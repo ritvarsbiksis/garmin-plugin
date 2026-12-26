@@ -1,0 +1,31 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
+  "name": "garmin",
+  "displayName": "Garmin",
+  "version": "0.1.0",
+  "description": "Ask Claude about your Garmin Connect data: sleep, HRV, Body Battery, stress, training load and single workouts. Connects the garmin-personal-mcp server, which uses Garmin's official, read-only Personal API, and adds skills for everyday Garmin questions and for in-depth analysis of one activity.",
+  "author": {
+    "name": "Ritvars Bikšis"
+  },
+  "repository": "https://github.com/ritvarsbiksis/garmin-plugin",
+  "license": "MIT",
+  "keywords": ["garmin", "garmin-connect", "mcp", "sleep", "hrv", "body-battery", "training", "running", "cycling", "fitness"],
+  "userConfig": {
+    "api_key": {
+      "type": "string",
+      "title": "Garmin Personal API key",
+      "description": "Create one in Garmin Connect under Settings > Personal API (https://connect.garmin.com/app/settings/personalApiToken). Garmin shows it only once.",
+      "sensitive": true,
+      "required": true
+    }
+  },
+  "mcpServers": {
+    "garmin": {
+      "command": "uvx",
+      "args": ["garmin-personal-mcp==0.6.0"],
+      "env": {
+        "GARMIN_PERSONAL_API_KEY": "${user_config.api_key}"
+      }
+    }
+  }
+}

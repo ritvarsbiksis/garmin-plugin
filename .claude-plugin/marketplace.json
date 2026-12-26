@@ -1,0 +1,16 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
+  "name": "garmin-skills",
+  "description": "Garmin Connect tools for Claude Code",
+  "owner": {
+    "name": "Ritvars Bikšis"
+  },
+  "plugins": [
+    {
+      "name": "garmin",
+      "source": "./",
+      "description": "Garmin Connect over Garmin's official, read-only Personal API (garmin-personal-mcp server), plus garmin-mcp and garmin-activity-analysis skills",
+      "category": "health"
+    }
+  ]
+}
