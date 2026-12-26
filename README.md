@@ -28,11 +28,10 @@ You need [uv](https://docs.astral.sh/uv/getting-started/installation/), which do
 2. Inside Claude Code, add the marketplace and install the plugin:
 
    ```text
-   /plugin marketplace add /path/to/garmin-plugin
+   /plugin marketplace add ritvarsbiksis/garmin-plugin
    /plugin install garmin@garmin-skills
    ```
 
-   Once the repo is on GitHub, replace the path with `ritvarsbiksis/garmin-plugin`.
 3. Paste the key when Claude Code asks for **Garmin Personal API key**. If it doesn't ask, for example after installing from
    a shell, run `/plugin configure garmin@garmin-skills`. Don't paste the key into the chat.
 
